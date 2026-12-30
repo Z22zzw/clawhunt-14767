@@ -1,0 +1,52 @@
+{
+  "gate": {
+    "sample": {
+      "time": "2026-12-30T10:34:04+08:00",
+      "MiB": 6173,
+      "C": 5888,
+      "D": 32318,
+      "heavy": []
+    },
+    "preflight": "Preflight-20261230-103403-511.json",
+    "blocked": []
+  },
+  "package": "package-20261230-102821-664826",
+  "sha": "cff0e388e5d7536ea080035d2cff5f80fb0ada85dd93862c157c944187cebc04",
+  "args": [
+    "<WORKSPACE>\\outputs\\14767\\package-20261230-102821-664826\\Archive\\Windows\\Roofline\\Binaries\\Win64\\Roofline.exe",
+    "-unattended",
+    "-RenderOffscreen",
+    "-NoSplash",
+    "-NoP4",
+    "-NoSound",
+    "-windowed",
+    "-ResX=1920",
+    "-ResY=1080",
+    "-UseFixedTimeStep",
+    "-fps=60",
+    "-seconds=123",
+    "-Exec=<WORKSPACE>/outputs/14767/play-20261230-103404-045482/Binaries/0.txt",
+    "-UserDir=<WORKSPACE>\\outputs\\14767\\play-20261230-103404-045482\\User",
+    "-AbsLog=<WORKSPACE>\\outputs\\14767\\play-20261230-103404-045482\\Player.log"
+  ],
+  "frameIntents": {
+    "34": "001-title",
+    "174": "002-accelerate",
+    "225": "003-drift",
+    "263": "004-rail",
+    "280": "005-brake",
+    "306": "006-paused",
+    "690": "007-loss-gate",
+    "2011": "008-loss-lap2",
+    "3605": "009-loss-result",
+    "3913": "010-win-boost",
+    "3933": "011-win-launch",
+    "3983": "012-win-gate",
+    "5277": "013-win-lap2",
+    "5732": "014-win-corners",
+    "6577": "015-win-finishApproach",
+    "6859": "016-win-result",
+    "6899": "017-restarted"
+  },
+  "method": "Packaged Windows Development EXE with UE Enhanced Input key commands and UE Shot. Offscreen RHI. Programmed inputs, not a manual play or performance benchmark."
+}

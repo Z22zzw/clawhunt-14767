@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-30T10:30:39+08:00",
+  "order": "14767",
+  "playtested": false,
+  "files": {
+    "Archive\\Windows\\Roofline\\Binaries\\Win64\\Roofline.exe": {
+      "bytes": 367303168,
+      "sha256": "cff0e388e5d7536ea080035d2cff5f80fb0ada85dd93862c157c944187cebc04"
+    },
+    "Archive\\Windows\\Roofline\\Content\\Paks\\Roofline-Windows.pak": {
+      "bytes": 11041517,
+      "sha256": "ab80624b821af874d877ad9ff2923793ca9c4e5c037f96784994d0ef900e9bb0"
+    },
+    "uebp_LogFolder\\Log.txt": {
+      "bytes": 199223,
+      "sha256": "a85811091a05c7adddccef21dc7dc27d6178c5aad79a98db270f5324c2dcc055"
+    }
+  }
+}

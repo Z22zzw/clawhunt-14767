@@ -1,0 +1,173 @@
+Log started at 12/30/2026 10:27:20 (2026-12-30T02:27:20Z)
+Resolved project argument <WORKSPACE>\14767\Reference\Roofline\Roofline.uproject to <WORKSPACE>\14767\Reference\Roofline\Roofline.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at <LOCAL-PATH>
+No config file at <LOCAL-PATH>
+Configuration will be read from:
+  <LOCAL-PATH>
+No project scope config file at <WORKSPACE>\14767\Reference\Roofline\Saved\UnrealBuildTool\BuildConfiguration.xml. Creating default.
+Reading configuration file from: <LOCAL-PATH>
+Reading configuration file from: <WORKSPACE>\14767\Reference\Roofline\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from: <LOCAL-PATH>
+Log file: <WORKSPACE>\outputs\14767\reference-20261230-102720-565676\stage.log
+
+Setting temp directory to '<WORKSPACE>\tmp\tmp\UnrealBuildTool\e05002d3'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK version 10.0.22621.0 at <LOCAL-PATH>
+Found Universal CRT version 10.0.22621.0 at <LOCAL-PATH>
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+Command line: <LOCAL-PATH><WORKSPACE>\14767\Reference\Roofline\Roofline.uproject -NoHotReloadFromIDE -NoEngineChanges -Log=<WORKSPACE>\outputs\14767\reference-20261230-102720-565676\stage.log -MaxParallelActions=1 -NoPCH -UBARootDir=<WORKSPACE>\tmp\UBA -UBAStoreCapacityGb=2 -NoUBA -NoXGE -NoFASTBuild -NoSNDBS
+Executing up to 1 actions based on MaxProcessorCount override
+Creating makefile for RooflineEditor (no existing makefile)
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Skipping <LOCAL-PATH>
+Skipping <LOCAL-PATH>
+Compiling <WORKSPACE>\14767\Reference\Roofline\Intermediate\Build\BuildRules\RooflineModuleRules.dll: Assembly does not exist
+Compiler: <LOCAL-PATH>
+Linker: <LOCAL-PATH>
+Library Manager: <LOCAL-PATH>
+Resource Compiler: <LOCAL-PATH>
+Resource Converter: <LOCAL-PATH>
+Using EngineIncludeOrderVersion.Unreal5_9 for target RooflineEditor.Target.cs
+Building UnrealEditor - RooflineEditor - Win64 - Development
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: '<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+Parsing headers for RooflineEditor
+  Running Internal UnrealHeaderTool <WORKSPACE>\14767\Reference\Roofline\Roofline.uproject <WORKSPACE>\14767\Reference\Roofline\Intermediate\Build\Win64\RooflineEditor\RooflineEditor.uhtmanifest -WarningsAsErrors -installed
+UHT compiled-in object format Default
+Step - Parse Headers
+Reading engine version from file: <LOCAL-PATH>
+Got engine version 5.9.0
+Step - Populate symbol table
+Step - Exports
+       Exporter Stats skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+       Running exporter ClassManifest
+UHT processed RooflineEditor in 6.1525292 seconds (5 generated files written)
+Building RooflineEditor...
+===== Toolchain Information =====
+Using ISPC compiler (<LOCAL-PATH>
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35741 toolchain (<LOCAL-PATH>
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 8 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 15.22 GB physical, 24.81 GB/48.04 GB committed
+  UBA Storage capacity 2 GB
+  UBA RootDir <WORKSPACE>\tmp\UBA
+Cache bucket 416513229 used. Action: Compile [x64] Module.Roofline.gen.cpp ()
+Cache bucket 2611342960 used. Action: Compile [x64] PerModuleInline.gen.cpp ()
+All processes queued
+[1/8] Compile [x64] Module.Roofline.gen.cpp [NoUba]
+[2/8] Compile [x64] PerModuleInline.gen.cpp [NoUba]
+[3/8] Compile [x64] Roofline.cpp [NoUba]
+[4/8] Compile [x64] RooflineRulesReplay.cpp [NoUba]
+[5/8] Link [x64] UnrealEditor-Roofline.lib [NoUba]
+[6/8] Compile Resource [x64] Default.rc2 [NoUba]
+[7/8] Link [x64] UnrealEditor-Roofline.dll [NoUba]
+[8/8] WriteMetadata RooflineEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 21.81 seconds
+Output binary: <LOCAL-PATH>
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.277] +36.021 UnrealBuildTool
+   0.277          [  0.279]  +0.285 Main
+   0.277             0.279          [  0.296]  +0.114 XmlConfig.ReadConfigFiles()
+   0.277             0.279          [  0.416]  +0.000 FileMetadataPrefetch.QueueEngineDirectory()
+   0.277             0.279          [  0.426]  +0.037 AddTelemetry
+   0.277             0.279          [  0.472]  +0.000 SingleInstanceMutex.Acquire()
+   0.277             0.279          [  0.472]  +0.092 RegisterPlatforms
+   0.277             0.279             0.472          [  0.472]  +0.092 UEBuildPlatform.RegisterPlatforms()
+   0.277          [  0.577]  +0.029 TargetDescriptor.ParseCommandLine()
+   0.277          [  0.648]  +3.332 RulesCompiler.CreateTargetRulesAssembly()
+   0.277             0.648          [  0.669]  +0.155 EngineRulesPlugins
+   0.277             0.648          [  0.830]  +0.260 EngineRulesFetchDirs
+   0.277             0.648          [  1.090]  +0.001 Finding engine modules
+   0.277             0.648          [  1.092]  +0.000 Finding engine modules
+   0.277             0.648          [  1.092]  +0.000 Finding engine modules
+   0.277             0.648          [  1.092]  +0.000 Finding engine modules
+   0.277             0.648          [  1.092]  +0.000 Finding engine modules
+   0.277             0.648          [  1.092]  +0.000 Finding engine modules
+   0.277             0.648          [  1.092]  +0.005 Finding plugin modules
+   0.277             0.648          [  1.098]  +0.009 EngineRulesAssembly
+   0.277             0.648          [  1.107]  +0.001 ProgramRulesAssembly
+   0.277             0.648             1.107          [  1.107]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.107]  +0.000 Finding program targets
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program targets
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program targets
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program targets
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program targets
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program modules
+   0.277             0.648             1.107          [  1.108]  +0.000 Finding program targets
+   0.277             0.648          [  1.108]  +2.871 ProjectRulesAssembly
+   0.277             0.648             1.108          [  1.110]  +2.867 Compiling rules assembly (RooflineModuleRules.dll)
+   0.277          [  0.651]  +0.000 Checking dependent timestamps
+   0.277          [  3.980]  +0.132 RulesAssembly.CreateTargetRules()
+   0.277          [  4.165]  +0.001 CppDependencyCache
+   0.277          [  4.167]  +0.000 CppDependencyCache
+   0.277          [  4.174]  +4.643 RooflineEditor Win64 Development
+   0.277             4.174          [  4.501]  +0.008 UEBuildTarget.PreBuildSetup().ValidatePlugins
+   0.277             4.174          [  4.509]  +0.052 UEBuildTarget.PreBuildSetup().ValidateModules
+   0.277             4.174          [  4.852]  +2.687 UHTExecution.SetupUObjectModules()
+   0.277             4.174          [  7.856]  +0.302 UHTManifest
+   0.277             4.174          [  7.961]  +0.269 UEBuildBinary.Build()
+   0.277             4.174          [  8.158]  +6.156 Executing UnrealHeaderTool
+   0.277             4.174          [  8.231]  +0.000 CacheInlineGenCppData
+   0.277             4.174          [  8.781]  +0.000 WaitOnWrites
+   0.277             4.174          [  8.818]  +0.065 SavingMakefile
+   0.277             4.174          [ 14.317]  +0.022 UHTExecution.UpdateTimestamps()
+   0.277          [  8.819]  +5.498 UHTWait
+   0.277          [ 14.342]  +0.000 CppDependencyCache
+   0.277          [ 14.342]  +0.054 Preparing ActionGraph
+   0.277            14.342          [ 14.342]  +0.002 ActionGraph.CheckForConflicts
+   0.277            14.342          [ 14.345]  +0.005 ActionGraph.CheckPathLengths
+   0.277            14.342          [ 14.356]  +0.005 LinkActions
+   0.277            14.342            14.356          [ 14.361]  +0.000 DetectActionGraphCycles
+   0.277            14.342          [ 14.363]  +0.000 GatherPrerequisiteActions
+   0.277            14.342          [ 14.364]  +0.000 Reading action history
+   0.277            14.342          [ 14.365]  +0.000 CppDependencyCacheWait
+   0.277            14.342          [ 14.367]  +0.013 GatherOutdatedActions
+   0.277            14.342            14.367          [ 14.367]  +0.012 Cache individual outdated actions
+   0.277            14.342            14.367          [ 14.380]  +0.000 Cache outdated actions based on recursive prerequisites
+   0.277            14.342          [ 14.384]  +0.003 LinkActions
+   0.277            14.342            14.384          [ 14.384]  +0.000 DetectActionGraphCycles
+   0.277            14.342          [ 14.388]  +0.000 DeleteOutdatedProducedItems
+   0.277            14.342          [ 14.389]  +0.005 SaveActionHistory
+   0.277            14.342          [ 14.396]  +0.001 CreateDirectoriesForProducedItems
+   0.277          [ 14.405] +21.811 ActionGraph.ExecuteActions()
+   0.277            14.405          [ 14.411]  +0.581 GarbageCollect
+   0.277          [ 36.217]  +0.000 Deploying targets
+   0.277          [ 36.219]  +0.000 DisconnectCache
+   0.277          [ 36.221]  +0.000 SaveCasTable
+   0.277          [ 36.225]  +0.070 Saving caches
+   0.277          [ 36.295]  +0.000 FileMetadataPrefetch.Stop()
+   0.277          [ 36.296]  +0.002 TelemetryService.FlushEvents

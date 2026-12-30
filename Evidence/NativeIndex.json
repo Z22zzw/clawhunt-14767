@@ -1,0 +1,123 @@
+{
+  "source": [
+    "Reference/Roofline/Roofline.uproject",
+    "Starter/RooflineStarter/RooflineStarter.uproject"
+  ],
+  "sdk": {
+    "folder": "outputs/14767/sdk-20261230-102643-124086",
+    "receipt": "9c66464f3390a880f040ab06cb93ca17b28981f7f19ee95317d74aa696b2d7bd",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 5444,
+      "stop": ""
+    }
+  },
+  "starter": {
+    "folder": "outputs/14767/starter-20261230-102644-492446",
+    "receipt": "81af3779aa5fbfe78fa96bc611748598ed989901bd7f7872809abbdf279d5324",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 3596,
+      "stop": ""
+    }
+  },
+  "reference": {
+    "folder": "outputs/14767/reference-20261230-102720-565676",
+    "receipt": "3700e88e58d8a47467a871102bd1a7741b085eb76c2479f9da7f8ced65bceb18",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 3950,
+      "stop": ""
+    }
+  },
+  "tests": {
+    "folder": "outputs/14767/tests-20261230-102757-789738",
+    "receipt": "f3a6b9b56ce7bb98ff3e1179eec17c8ed17faf7afa293624a2b8effa118865f6",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 2659,
+      "stop": ""
+    },
+    "cases": [
+      {
+        "fullTestPath": "Arcade.Roofline.RulesReplay",
+        "state": "Success",
+        "errors": 0,
+        "warnings": 0
+      }
+    ],
+    "reportSHA256": "08599f7187d9d99f3c2cf429287f9cf7fd1617f67902376113034360dfbd9a93"
+  },
+  "package": {
+    "folder": "outputs/14767/package-20261230-102821-664826",
+    "receipt": "26458aefe4385dc7f9f0ab6fe567a57287bc1cd1ada73b47b7d7ff7feabede9d",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 1449,
+      "stop": ""
+    },
+    "files": {
+      "Archive\\Windows\\Roofline\\Binaries\\Win64\\Roofline.exe": {
+        "bytes": 367303168,
+        "sha256": "cff0e388e5d7536ea080035d2cff5f80fb0ada85dd93862c157c944187cebc04"
+      },
+      "Archive\\Windows\\Roofline\\Content\\Paks\\Roofline-Windows.pak": {
+        "bytes": 11041517,
+        "sha256": "ab80624b821af874d877ad9ff2923793ca9c4e5c037f96784994d0ef900e9bb0"
+      },
+      "uebp_LogFolder\\Log.txt": {
+        "bytes": 199223,
+        "sha256": "a85811091a05c7adddccef21dc7dc27d6178c5aad79a98db270f5324c2dcc055"
+      }
+    },
+    "packageEntry": [
+      "outputs/14767/package-20261230-102821-664826/Archive/Windows/Roofline.exe"
+    ],
+    "bytes": 980258620
+  },
+  "packagedRuns": [
+    {
+      "folder": "outputs/14767/play-20261230-103057-912666",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 3803,
+        "stop": ""
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 17,
+      "uniquePixelHashes": 17,
+      "receiptSHA": "3ff275135ef25c8e5fa0948651f0c10b5eaf4bebb4ae76ef7db4a3b63c0f66a3",
+      "logSHA": "2343d6641b18b29c9fa6a849e6e251946225a1f5e2e3ca8533acf97b806bc91b"
+    },
+    {
+      "folder": "outputs/14767/play-20261230-103212-954670",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 3768,
+        "stop": ""
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 17,
+      "uniquePixelHashes": 17,
+      "receiptSHA": "e1c173f68bc365c9bd866dc54303069026e8255aac4f6e4f6f80882ea8b50b2b",
+      "logSHA": "f1ffc7226c14e2d24456c3b95e8389801595d97236c14a4a046e16acb942f0cf"
+    },
+    {
+      "folder": "outputs/14767/play-20261230-103404-045482",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 3820,
+        "stop": ""
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 17,
+      "uniquePixelHashes": 17,
+      "receiptSHA": "6385ba58c50f437cc3eaa2ac5b7c5cfd4dfb0d8ff6e4d7bdc72ada2710f0de61",
+      "logSHA": "3b64357ab3797fcedda879193a766a9cfc5a5ff6e6a03fbe3ba3f3f81a7e3a5f"
+    }
+  ],
+  "reviewRecord": "outputs/14767/Review.md"
+}
